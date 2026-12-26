@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="eyebrow">STUDENT PRODUCTIVITY</p>
+      <h1>Task Manager</h1>
+      <p class="subtitle">Plan your day, one task at a time.</p>
+    </header>
+
+    <form id="task-form" class="task-form">
+      <input id="task-input" type="text" placeholder="What do you need to do?" maxlength="100" required>
+      <button type="submit">Add task</button>
+    </form>
+
+    <section class="toolbar">
+      <span id="task-count">0 tasks</span>
+      <button id="clear-completed" class="text-button" type="button">Clear completed</button>
+    </section>
+
+    <ul id="task-list" aria-live="polite"></ul>
+    <p id="empty-state" class="empty">No tasks yet. Add your first task above.</p>
+    <footer>Made with HTML, CSS and JavaScript</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
